@@ -2,8 +2,8 @@
 
 **Experiment Name:** UX Research and Problem Identification for an Intelligent Public Transportation Rerouting System
 
-**Name: HARI PRIYA M**  
-**Register Number: 212224240047**  
+**Name: Mohamed thowfiq M**  
+**Register Number: 212225040244**  
 
 ## Aim:
 
